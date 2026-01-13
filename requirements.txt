@@ -1,0 +1,4 @@
+Django==5.0.2
+django-cors-headers==4.2.0
+openai==0.28
+python-dotenv==1.0.0
